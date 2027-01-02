@@ -57,6 +57,7 @@ GET /%TESTNUMBER0001 HTTP/1.1
 Host: :8080
 User-Agent: curl/%VERSION
 Accept: */*
+Cookie: emptybracket=1
 
 </protocol>
 <file name="%LOGDIR/jar%TESTNUMBER.txt" mode="text">
